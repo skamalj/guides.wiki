@@ -6,7 +6,7 @@ In addition to the course, I went through official documentation available here 
 There are 3 sections which are important from exam point of view. 
 * Develop
 * Publish
-* Reference
+* Reference    
 You see these links in top bar. I am covering the links from Develop and Publish section in wiki below.    
      
 "Reference" section is absolutely important and in my view you cannot hope to pass the exam without  going through this.  All the policies which I refer below in the wiki, one should go through its reference documentation in this section and understand all the parameters and configurations involved. I give one example below for one policy - "PopulateCache".     
