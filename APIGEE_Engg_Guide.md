@@ -77,7 +77,7 @@ Flow Variables - https://docs.apigee.com/api-platform/fundamentals/introduction-
 
 # Policies 
 What is policy - https://docs.apigee.com/api-platform/develop/policy-attachment-and-enforcement  
-* Do Watch the Video in above page.   
+* Do Watch the Video in above page.     
 Attaching Policy - https://docs.apigee.com/api-platform/develop/attaching-and-configuring-policies-management-ui   
  
 # Fault Handling 
