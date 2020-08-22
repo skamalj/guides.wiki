@@ -178,9 +178,7 @@ There are some nice videos on this topic and all are consolidated on [this page]
 
 # Security  
 
-# TargetServers  
-
-# KeyValue Maps 
+# TargetServers   
 
 # Microgateway 
 
