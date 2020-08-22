@@ -9,9 +9,9 @@ There are 3 sections which are important from exam point of view.
 * Reference    
 You see these links in top bar. I am covering the links from Develop and Publish section in wiki below.    
      
-"Reference" section is absolutely important and in my view you cannot hope to pass the exam without  going through this.  All the policies which I refer below in the wiki, one should go through its reference documentation in this section and understand all the parameters and configurations involved. I give one example below for one policy - "PopulateCache".     
+"Reference" section is absolutely important and in my view one cannot hope to pass the exam without  going through this.  All the policies which I refer below in the wiki, one should go through its reference documentation in this section and understand all the parameters and configurations involved. I give you example below for one of the policy "PopulateCache".     
     
-Now for this policy you should know 
+Now for this policy, if you look at the structure below,  you should know 
 * what is "CacheKey"?
 * How "cacheKey" is created?
 * What are different scopes?
