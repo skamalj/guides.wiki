@@ -76,8 +76,9 @@ Conditional Flows - https://youtu.be/H3dbycHbPpA
 Flow Variables - https://docs.apigee.com/api-platform/fundamentals/introduction-flow-variables    
 
 # Policies 
-What is policy - https://docs.apigee.com/api-platform/develop/policy-attachment-and-enforcement  
-* Do Watch the Video in above page.     
+What is policy - https://docs.apigee.com/api-platform/develop/policy-attachment-and-enforcement     
+* Do watch video in above page 
+         
 Attaching Policy - https://docs.apigee.com/api-platform/develop/attaching-and-configuring-policies-management-ui   
  
 # Fault Handling 
