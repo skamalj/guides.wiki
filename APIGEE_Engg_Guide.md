@@ -171,7 +171,9 @@ There are some nice videos on this topic and all are consolidated on [this page]
 > Used for long-term caching or with backends where data does not change frequently        
 > Can only be applied to proxy endpoint preflow request and target endpoint postflow response and only once in request or response.     
 > Needs to be added at both places if manual coding , this is done by the UI itself in portal when added to anyone.      
-* Key Value Map Operations
+* Key Value Map Operations     
+[KVM Overview](https://docs.apigee.com/api-platform/cache/key-value-maps)   
+[Creating KVM](https://docs.apigee.com/api-platform/cache/creating-and-editing-environment-keyvalue-maps)
 
 # Logging  
 
