@@ -177,7 +177,42 @@ There are some nice videos on this topic and all are consolidated on [this page]
 
 # Rate Limiting and Quotas 
 
-# Security  
+# Security 
+This is one of the biggest topic by far.   
+Start here - https://docs.apigee.com/api-platform/security/api-security . I will recommend that you read every single page under this, but if short on time then go through the one's I have linked below.   
+
+## OAuth Grant Types 
+
+Videos - https://docs.apigee.com/api-platform/security/oauth/oauth2-videos
+
+### [Client Credentials](https://docs.apigee.com/api-platform/security/oauth/oauth-20-client-credentials-grant-type)    
+* App is the resource owner 
+* Resource owner is not involved 
+* Trusted client application Ex. Cron jobs, server-side applications 
+
+
+### [Auth](https://docs.apigee.com/api-platform/security/oauth/oauth-v2-policy-authorization-code-grant-type)    
+* These are 3rd party application I.e untrusted clients 
+* Resource owner consent is required  
+
+### [Password](https://docs.apigee.com/api-platform/security/oauth/implementing-password-grant-type) 
+* Highly trusted first party client application  
+* Client credentials are shared with app  
+
+### Implicit 
+* Simplified Auth type, where application is 3rd party but is single page. So auth token is accessible to rest of the application to get accesstokens 
+ 
+### [Accessing Tokens and Codes](https://docs.apigee.com/api-platform/security/oauth/access-tokens)
+
+### Policies
+* AccessControl
+* BasicAuthentication
+* JSONThreatProtection
+* OAuthV2
+* RegularExpressionProtection
+* XMLThreatProtection
+* SOAPMessageValidation
+
 
 # TargetServers   
 
