@@ -294,5 +294,9 @@ Video - https://www.youtube.com/watch?v=w_HDOgO8FEI
 # TargetServers   
 
 # Microgateway 
+### [Getting Started with EdgeMicrogateway](https://docs.apigee.com/api-platform/microgateway/3.1.5/setting-and-configuring-edge-microgateway#Cloud%20config)
+* This url embeds version in the path, so may change in future. In general, edge micro documentation is located at the bottom of "Develop" section in the documentation.
+* Policies available in "edge" are not available in edge micro-gateway, so any API defined with edge micro-gateway needs to utilize plugins available at micro-gateway.
+### [Using plugins with edge microgateway](https://docs.apigee.com/api-platform/microgateway/3.1.5/use-plugins)
 
 # API Products and Apps 
