@@ -281,7 +281,13 @@ Video - https://www.youtube.com/watch?v=w_HDOgO8FEI
 ### Policy
 * JavaScript
 
-# Callouts
+# Shared Flow and Flow Callout
+
+### [Overview Creating Shared Flow](https://docs.apigee.com/api-platform/fundamentals/shared-flows)
+### [Flow Hooks](https://docs.apigee.com/api-platform/fundamentals/flow-hooks)
+* Point to understand is that flow hooks execute for all proxies in an **environment**
+* Flow hooks are attached in pre-proxy, pre-target for request flow and post-proxy and post-target for response (total 4)
+### [Proxy Chaining](https://docs.apigee.com/api-platform/fundamentals/connecting-proxies-other-proxies)
 
 # TargetServers   
 
