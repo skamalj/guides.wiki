@@ -12,6 +12,6 @@ I did not go through publish process, I just went through it and let it fail to 
 
 ## Custom Skill
 * [Create Intents, Utterances and Slots](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-intents-utterances-and-slots.html)
-* * At the bottom of above page, there is "json" example, use that to update the code that you generated in development section and see if you can get it to work.
+* * At the bottom of above page, there is "json" example, use that to update the code that you generated in development section and see if you can get it to work. My code is here for [reference](https://github.com/skamalj/aws-alexa)
 ## Skill Interfaces
 ## Pre-built Skills
