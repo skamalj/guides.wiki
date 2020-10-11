@@ -1,0 +1,17 @@
+This guide covers material for Alexa skill builder speciality certification.  This exam, unlike other, goes too deep into the subject, so you will need to understand all the details around build , test , deploy cycle for skills along with all details of request, response jsons , interfaces and 3rd party integrations. In the links below, wherever you see code examples, do them where feasible. For most part you can get away by just using your phone as a test device. I had access to Alexa Echo, which I used along with phone.
+I did not go through publish process, I just went through it and let it fail to understand the process.
+
+## Skill Development
+* [Different Skill Models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html)
+* [Skill Invocation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/understanding-how-users-invoke-custom-skills.html)
+* [Build Skill using Console](https://developer.amazon.com/en-US/docs/alexa/devconsole/create-a-skill-and-choose-the-interaction-model.html)
+* * This above step walks you through build and test cycle for a skill. At this point just go through the process, most of the things may not make sense and that is fine.
+* [Understand Alexa Hosted Skills](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/build-a-skill-end-to-end-using-an-alexa-hosted-skill.html)
+* Build Skill Using CLI [Overview](https://developer.amazon.com/en-US/docs/alexa/smapi/quick-start-alexa-skills-kit-command-line-interface.html) and [Create Skill using CLI](https://developer.amazon.com/en-US/docs/alexa/smapi/ask-cli-intro.html) 
+* * I used CLI predominantly from this point onward. Using CLI gets you detailed access to all the code and build files, so one can understand what exactly goes behind the scenes. Developer console was used to view what all was being created in what section when CLI pushed the code.
+
+## Custom Skill
+* [Create Intents, Utterances and Slots](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-intents-utterances-and-slots.html)
+* * At the bottom of above page, there is "json" example, use that to update the code that you generated in development section and see if you can get it to work.
+## Skill Interfaces
+## Pre-built Skills
