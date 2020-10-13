@@ -8,14 +8,14 @@ I did not go through publish process, I just went through it and let it fail to 
 >>  * Can be changed anytime during development 
 >>  * Cannot be changed once skill is published
 * [Build Skill using Console](https://developer.amazon.com/en-US/docs/alexa/devconsole/create-a-skill-and-choose-the-interaction-model.html)
-* * This above step walks you through build and test cycle for a skill. At this point just go through the process, most of the things may not make sense and that is fine.
+  * This above step walks you through build and test cycle for a skill. At this point just go through the process, most of the things may not make sense and that is fine.
 * [Understand Alexa Hosted Skills](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/build-a-skill-end-to-end-using-an-alexa-hosted-skill.html)
 * Build Skill Using CLI [Overview](https://developer.amazon.com/en-US/docs/alexa/smapi/quick-start-alexa-skills-kit-command-line-interface.html) and [Create Skill using CLI](https://developer.amazon.com/en-US/docs/alexa/smapi/ask-cli-intro.html) 
-* * I used CLI predominantly from this point*  onward. Using CLI gets you detailed access to all the code and build files, so one can understand what exactly goes behind the scenes. Developer console was used to view what all was being created in what section when CLI pushed the code.
+  * I used CLI predominantly from this point*  onward. Using CLI gets you detailed access to all the code and build files, so one can understand what exactly goes behind the scenes. Developer console was used to view what all was being created in what section when CLI pushed the code.
 
 ## Custom Skill
 * [Create Intents, Utterances and Slots](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-intents-utterances-and-slots.html)
-* * At the bottom of above page, there is "json" example, use that to update the code that you generated in development section and see if you can get it to work. My code is here for [reference](https://github.com/skamalj/aws-alexa)
+  * At the bottom of above page, there is "json" example, use that to update the code that you generated in development section and see if you can get it to work. My code is here for [reference](https://github.com/skamalj/aws-alexa)
 * [Custom Slot Types](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-and-edit-custom-slot-types.html)
 * [Synonyms and IDs](https://developer.amazon.com/en-US/docs/alexa/custom-skills/define-synonyms-and-ids-for-slot-type-values-entity-resolution.html)
 * [Collect Multiple Values](https://developer.amazon.com/en-US/docs/alexa/custom-skills/collect-multiple-values-in-a-slot.html)
@@ -37,16 +37,16 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Slot Validation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/validate-slot-values.html)
 * ### My Notes on Dialog Delegation
 > > * Intent confirmation 
-> > * * Know how to define intent confirmation? 
-> > * * How do you handle if user changes the input during confirmation ? 
-> > * * Check Intent.confirmationStatus, value for this is set to DENIED (else it is CONFIRMED) and DialogState is COMPLETED.  
+> >   * Know how to define intent confirmation? 
+> >   * How do you handle if user changes the input during confirmation ? 
+> >     * Check Intent.confirmationStatus, value for this is set to DENIED (else it is CONFIRMED) and DialogState is COMPLETED.  
 > > * Dialog Delegate 
-> > * * Auto Delegation can be enabled for whole skill or for individual intents 
-> > * * In this case intentrequest is sent only when all slots are filled 
-> > * * Manage yourself – Use Dialog.Delegate, Dialog.ElicitSlot, ConfirmSlot to fill the slot values. IntentRequest by backend is received after each turn. 
-> > * * Dialog.Delegate directive can only be used while DialogState is incomplete. 
-> > * * Auto-delegation can be defined for whole skill and then can be manually defined for selective intents. 
-> > * * Auto delegation can be enabled in custom->interfaces (on Console)
-> > * * In JSON, delegationStrategy is defined in dialog or in intents. Values can be "ALWAYS" or "SKILL_RESPONSE" (turned off for skill)
+> >   * Auto Delegation can be enabled for whole skill or for individual intents 
+> >   * In this case intentrequest is sent only when all slots are filled 
+> >   * Manage yourself – Use Dialog.Delegate, Dialog.ElicitSlot, ConfirmSlot to fill the slot values. IntentRequest by backend is received after each turn. 
+> >   * Dialog.Delegate directive can only be used while DialogState is incomplete. 
+> >   * Auto-delegation can be defined for whole skill and then can be manually defined for selective intents. 
+> >   * Auto delegation can be enabled in custom->interfaces (on Console)
+> >   * In JSON, delegationStrategy is defined in dialog or in intents. Values can be "ALWAYS" or "SKILL_RESPONSE" (turned off for skill)
 ## Skill Interfaces
 ## Pre-built Skills
