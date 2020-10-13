@@ -31,6 +31,22 @@ I did not go through publish process, I just went through it and let it fail to 
 > > * In-built slots can be extended similar to custom slots.  Any new values added are treated alongside the inbuilt ones.  
 > > * Resolutions object is included in response to indicate if the resolution came from inbuilt values or custom values 
 > > * Custom slots can be modified at runtime using dynamic entities using Dialog.UpdateDynamicEntities (supports replace and update) 
-`
+### Dialog Model
+> > Dialog model runs within the scope of one intent. That is to complete the required values for a given intent.  Important pieces are "Required" slots, Slot Elicitation (To ask for slot values), Slot Confirmation (Confirming slot value with user), Intent Confirmation (confirming entire intent with captured values) and finally slot validation rules. Work with code where possible to understand the dialog structure.
+* [Elicitation and Confirmation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/define-the-dialog-to-collect-and-confirm-required-information.html)
+* [Slot Validation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/validate-slot-values.html)
+* ### My Notes on Dialog Delegation
+> > * Intent confirmation 
+> > * * Know how to define intent confirmation? 
+> > * * How do you handle if user changes the input during confirmation ? 
+> > * * Check Intent.confirmationStatus, value for this is set to DENIED (else it is CONFIRMED) and DialogState is COMPLETED.  
+> > * Dialog Delegate 
+> > * * Auto Delegation can be enabled for whole skill or for individual intents 
+> > * * In this case intentrequest is sent only when all slots are filled 
+> > * * Manage yourself – Use Dialog.Delegate, Dialog.ElicitSlot, ConfirmSlot to fill the slot values. IntentRequest by backend is received after each turn. 
+> > * * Dialog.Delegate directive can only be used while DialogState is incomplete. 
+> > * * Auto-delegation can be defined for whole skill and then can be manually defined for selective intents. 
+> > * * Auto delegation can be enabled in custom->interfaces (on Console)
+> > * * In JSON, delegationStrategy is defined in dialog or in intents. Values can be "ALWAYS" or "SKILL_RESPONSE" (turned off for skill)
 ## Skill Interfaces
 ## Pre-built Skills
