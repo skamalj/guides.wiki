@@ -49,7 +49,6 @@ I did not go through publish process, I just went through it and let it fail to 
 > >   * Auto delegation can be enabled in custom->interfaces (on Console)
 > >   * In JSON, delegationStrategy is defined in dialog or in intents. Values can be "ALWAYS" or "SKILL_RESPONSE" (turned off for skill)
 * ### [Using Built-in Intents](https://developer.amazon.com/en-US/docs/alexa/custom-skills/implement-the-built-in-intents.html)
-> > Which intents are available ? How to extend these ? which ones are required to be implemented (there is one find it out in this page)?
   * [Standard Intents](https://developer.amazon.com/en-US/docs/alexa/custom-skills/standard-built-in-intents.html) 
 ## Skill Interfaces
 ## Pre-built Skills
