@@ -62,9 +62,11 @@ I did not go through publish process, I just went through it and let it fail to 
 > >   * FallbackIntentSenstivity controls what and how many utterances go to fallback 
 > > * Only list type from built-in slot types can be extended for custom values  
 ### Handle Requests
-* [Request Types and Handlers](https://developer.amazon.com/en-US/docs/alexa/custom-skills/handle-requests-sent-by-alexa.html)
+* [Request Types and Handlers](https://developer.amazon.com/en-US/docs/alexa/custom-skills/handle-requests-sent-by-alexa.html). This page covers different pieces of response which can be sent Ex text, cards, re-prompt etc. understand these.
 * [Managing sessions](https://developer.amazon.com/en-US/docs/alexa/custom-skills/manage-skill-session-and-session-attributes.html)
-  * [Understand session attributes](https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-nodejs/manage-attributes.html)  used nodejs for practice, hence this example is from node sdk.  If you need links for other sdks then check it on the previous link.
+  * [Understand session attributes](https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-nodejs/manage-attributes.html)  I used nodejs for practice, hence this example is from node sdk.  If you need links for other sdks then check it on the previous link.
+* [Enriching response with cards](https://developer.amazon.com/en-US/docs/alexa/custom-skills/include-a-card-in-your-skills-response.html)
+* [Handling delayed/long responses](https://developer.amazon.com/en-US/docs/alexa/custom-skills/send-the-user-a-progressive-response.html)
 
 ## Skill Interfaces
 ## Pre-built Skills
