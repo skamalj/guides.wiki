@@ -19,7 +19,7 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Custom Slot Types](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-and-edit-custom-slot-types.html)
 * [Synonyms and IDs](https://developer.amazon.com/en-US/docs/alexa/custom-skills/define-synonyms-and-ids-for-slot-type-values-entity-resolution.html)
 * [Collect Multiple Values](https://developer.amazon.com/en-US/docs/alexa/custom-skills/collect-multiple-values-in-a-slot.html)
-* ### My Notes on Custom and Extended Slots
+* ### My Notes
 > > * Custom slots – Used for list of items not supported by inbuilt types 
 > > * Returned values are not limited to list of values specified in definition.  If NLU engine understands other words as part of the type it will return that.  
 > > * Use Validation rules to limit the values if required 
@@ -35,7 +35,7 @@ I did not go through publish process, I just went through it and let it fail to 
 > > Dialog model runs within the scope of one intent. That is to complete the required values for a given intent.  Important pieces are "Required" slots, Slot Elicitation (To ask for slot values), Slot Confirmation (Confirming slot value with user), Intent Confirmation (confirming entire intent with captured values) and finally slot validation rules. Work with code where possible to understand the dialog structure.
 * [Elicitation and Confirmation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/define-the-dialog-to-collect-and-confirm-required-information.html)
 * [Slot Validation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/validate-slot-values.html)
-* ### My Notes on Dialog Delegation
+* ### My Notes
 > > * Intent confirmation 
 > >   * Know how to define intent confirmation? 
 > >   * How do you handle if user changes the input during confirmation ? 
