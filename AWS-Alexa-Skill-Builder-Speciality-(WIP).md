@@ -61,5 +61,10 @@ I did not go through publish process, I just went through it and let it fail to 
 > >   * Use Intent history to see what all utterances are going to fallback and use this to refine your model. Intent history is available under "interaction model" in developer console. 
 > >   * FallbackIntentSenstivity controls what and how many utterances go to fallback 
 > > * Only list type from built-in slot types can be extended for custom values  
+### Handle Requests
+* [Request Types and Handlers](https://developer.amazon.com/en-US/docs/alexa/custom-skills/handle-requests-sent-by-alexa.html)
+* [Managing sessions](https://developer.amazon.com/en-US/docs/alexa/custom-skills/manage-skill-session-and-session-attributes.html)
+  * [Understand session attributes](https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-nodejs/manage-attributes.html)  used nodejs for practice, hence this example is from node sdk.  If you need links for other sdks then check it on the previous link.
+
 ## Skill Interfaces
 ## Pre-built Skills
