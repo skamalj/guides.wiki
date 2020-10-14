@@ -50,5 +50,16 @@ I did not go through publish process, I just went through it and let it fail to 
 > >   * In JSON, delegationStrategy is defined in dialog or in intents. Values can be "ALWAYS" or "SKILL_RESPONSE" (turned off for skill)
 * ### [Using Built-in Intents](https://developer.amazon.com/en-US/docs/alexa/custom-skills/implement-the-built-in-intents.html)
   * [Standard Intents](https://developer.amazon.com/en-US/docs/alexa/custom-skills/standard-built-in-intents.html) 
+  * ### My Notes
+> > * Extend the intents: Provide samples to augment the existing functionality, but this is optional and generally there is no need to provide samples 
+> > * The structure of the intent is namespace.action<property@entitytype> Ex. AMAZON.SearchAction<object@WeatherForecast> 
+> > * Scoping Intents with Properties: More specific intents can be defined by using properties on entity types Action<propertyName@EntityType[propertyName]> 
+> > * Example: SearchAction<object@WeatherForecast[temperature] will restrict weather intent to utterances which refer / ask for temperature 
+> > * Standard built-in intents cannot use slots 
+> > * AMAZON.stopIntent is mandatory for skill certification and should return "shouldEndSession". 
+> > * AMAZON.FallbackIntent: This is not triggered when in dialog, unless specific utterances have been specified to match fallback 
+> >   * Use Intent history to see what all utterances are going to fallback and use this to refine your model. Intent history is available under "interaction model" in developer console. 
+> >   * FallbackIntentSenstivity controls what and how many utterances go to fallback 
+> > * Only list type from built-in slot types can be extended for custom values  
 ## Skill Interfaces
 ## Pre-built Skills
