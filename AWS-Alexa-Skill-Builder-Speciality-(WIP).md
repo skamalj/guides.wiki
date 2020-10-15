@@ -61,7 +61,7 @@ I did not go through publish process, I just went through it and let it fail to 
 > >   * Use Intent history to see what all utterances are going to fallback and use this to refine your model. Intent history is available under "interaction model" in developer console. 
 > >   * FallbackIntentSenstivity controls what and how many utterances go to fallback 
 > > * Only list type from built-in slot types can be extended for custom values  
-### Handle Requests
+### Handle Requests and Response
 * [Request Types and Handlers](https://developer.amazon.com/en-US/docs/alexa/custom-skills/handle-requests-sent-by-alexa.html). This page covers different pieces of response which can be sent Ex text, cards, re-prompt etc. understand these.
 * [Managing sessions](https://developer.amazon.com/en-US/docs/alexa/custom-skills/manage-skill-session-and-session-attributes.html)
   * [Understand session attributes](https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-nodejs/manage-attributes.html)  I used nodejs for practice, hence this example is from node sdk.  If you need links for other sdks then check it on the previous link.
@@ -73,6 +73,7 @@ I did not go through publish process, I just went through it and let it fail to 
 > > * LinkAccount – Used for account linking 
 > > * AskForPermissionConsent – Ask for user permissions 
 > > * On screen devices, card is only displayed if APL or display template is not provided 
+* [Using SSML in responses](https://developer.amazon.com/en-US/docs/alexa/custom-skills/speech-synthesis-markup-language-ssml-reference.html). Just a hint on how deep the exam goes, every tag in this one is potential question. 
 * [Handling delayed/long responses](https://developer.amazon.com/en-US/docs/alexa/custom-skills/send-the-user-a-progressive-response.html)
 ### [Provide personalized responces](https://developer.amazon.com/en-US/docs/alexa/custom-skills/add-personalization-to-your-skill.html)
 > > * Users should have voice profile activated, so that user can be recognized. 
