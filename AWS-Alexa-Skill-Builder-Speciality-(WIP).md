@@ -89,6 +89,7 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Mdel batch testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/batch-test-your-nlu-model.html)
 * [Using Alexa App for Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/test-and-debug-a-custom-skill.html)
 * [Beta Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/skills-beta-testing-for-alexa-skills.html)
-
+## In Skill Purchasing
 ## Skill Interfaces
 ## Pre-built Skills
+## Publish Skill
