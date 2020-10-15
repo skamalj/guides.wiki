@@ -89,7 +89,15 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Mdel batch testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/batch-test-your-nlu-model.html)
 * [Using Alexa App for Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/test-and-debug-a-custom-skill.html)
 * [Beta Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/skills-beta-testing-for-alexa-skills.html)
+* [Intent History](https://developer.amazon.com/en-US/docs/alexa/custom-skills/review-intent-history-devconsole.html)
+* [Testing a webservice](https://developer.amazon.com/en-US/docs/alexa/custom-skills/configure-web-service-self-signed-certificate.html)
 ## In Skill Purchasing
+* [Types of products](https://developer.amazon.com/en-US/docs/alexa/custom-skills/sell-products-in-an-alexa-skill.html)
+* [Create product](https://developer.amazon.com/en-US/docs/alexa/in-skill-purchase/create-isp-dev-console.html)
 ## Skill Interfaces
+## [Understand Account Linking](https://developer.amazon.com/en-US/docs/alexa/account-linking/account-linking-concepts.html)
+* [Implement authorization grant type - all skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-authorization-code-grant.html)
+* [Implement implicit grant type - custom skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-implicit-grant.html). Key takeaway, implicit is only available for custom skills.
 ## Pre-built Skills
 ## Publish Skill
+## Skill Metrics
