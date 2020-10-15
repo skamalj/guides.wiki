@@ -66,6 +66,13 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Managing sessions](https://developer.amazon.com/en-US/docs/alexa/custom-skills/manage-skill-session-and-session-attributes.html)
   * [Understand session attributes](https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-nodejs/manage-attributes.html)  I used nodejs for practice, hence this example is from node sdk.  If you need links for other sdks then check it on the previous link.
 * [Enriching response with cards](https://developer.amazon.com/en-US/docs/alexa/custom-skills/include-a-card-in-your-skills-response.html)
+> > * Simple – Text title and content 
+> > * Standard – Text Title and Content + small and largeimage urls 
+> > * Supports JPEG and PNG 
+> > * Image endpoints must be SSL enabled and have CORS enabled. 
+> > * LinkAccount – Used for account linking 
+> > * AskForPermissionConsent – Ask for user permissions 
+> > * On screen devices, card is only displayed if APL or display template is not provided 
 * [Handling delayed/long responses](https://developer.amazon.com/en-US/docs/alexa/custom-skills/send-the-user-a-progressive-response.html)
 
 ## Skill Interfaces
