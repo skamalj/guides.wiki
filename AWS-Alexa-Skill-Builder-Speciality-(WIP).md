@@ -74,8 +74,7 @@ I did not go through publish process, I just went through it and let it fail to 
 > > * AskForPermissionConsent – Ask for user permissions 
 > > * On screen devices, card is only displayed if APL or display template is not provided 
 * [Handling delayed/long responses](https://developer.amazon.com/en-US/docs/alexa/custom-skills/send-the-user-a-progressive-response.html)
-### Personalization
-* [Provide personalized responces](https://developer.amazon.com/en-US/docs/alexa/custom-skills/add-personalization-to-your-skill.html)
+### [Provide personalized responces](https://developer.amazon.com/en-US/docs/alexa/custom-skills/add-personalization-to-your-skill.html)
 > > * Users should have voice profile activated, so that user can be recognized. 
 > > * Privacy policy is must for skills using personalization 
 > > * Profile API will return details of account holder not the details of user identified by Alexa. 
