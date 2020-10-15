@@ -82,6 +82,13 @@ I did not go through publish process, I just went through it and let it fail to 
 > > * Alexa requests include personId( details of person speaking) and userid( user object of alexa account). Skill can use person object to personalize the skill response. 
 > > * Without account linking accesstokens are not present in the requests 
 > > * [Personalization and Account linking](https://developer.amazon.com/en-US/docs/alexa/custom-skills/personalization-and-account-linking.html). Understand the relation between two and how they operate together.
+### Testing the Skill
+* [Test and debug using console](https://developer.amazon.com/en-US/docs/alexa/devconsole/test-your-skill.html)
+* [Identify Utterance Conflict](https://developer.amazon.com/en-US/docs/alexa/custom-skills/find-utterance-conflicts-in-your-model.html)
+* [Test using Utterance Profiler](https://developer.amazon.com/en-US/docs/alexa/custom-skills/test-utterances-and-improve-your-interaction-model.html)
+* [Mdel batch testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/batch-test-your-nlu-model.html)
+* [Using Alexa App for Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/test-and-debug-a-custom-skill.html)
+* [Beta Testing](https://developer.amazon.com/en-US/docs/alexa/custom-skills/skills-beta-testing-for-alexa-skills.html)
 
 ## Skill Interfaces
 ## Pre-built Skills
