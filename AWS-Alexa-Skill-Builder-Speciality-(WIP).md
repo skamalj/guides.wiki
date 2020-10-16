@@ -1,6 +1,8 @@
 This guide covers material for Alexa skill builder speciality certification.  This exam, unlike other, goes too deep into the subject, so you will need to understand all the details around build , test , deploy cycle for skills along with all details of request, response jsons , interfaces and 3rd party integrations. In the links below, wherever you see code examples, do them where feasible. For most part you can get away by just using your phone as a test device. I had access to Alexa Echo, which I used along with phone.
 I did not go through publish process, I just went through it and let it fail to understand the process.
 
+## [Build and publish Alexa skill tutorial](https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-code-samples/build-an-engaging-alexa-skill)
+
 ## Skill Development
 * [Different Skill Models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html)
 * [Skill Invocation](https://developer.amazon.com/en-US/docs/alexa/custom-skills/understanding-how-users-invoke-custom-skills.html)
@@ -108,4 +110,6 @@ I did not go through publish process, I just went through it and let it fail to 
 ## Pre-built Skills
 * [Different skill models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html) and [pre-built skill list and types](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/list-of-skills.html)
 ## Publish Skill
+* [Build and publish Alexa skill tutorial](https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-code-samples/build-an-engaging-alexa-skill/module-8)
+> > This is page 8 of tutorial, but you should do this whole tutorial as well.
 ## Skill Metrics
