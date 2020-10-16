@@ -96,10 +96,16 @@ I did not go through publish process, I just went through it and let it fail to 
 ## In Skill Purchasing
 * [Types of products](https://developer.amazon.com/en-US/docs/alexa/custom-skills/sell-products-in-an-alexa-skill.html)
 * [Create product](https://developer.amazon.com/en-US/docs/alexa/in-skill-purchase/create-isp-dev-console.html)
-## Skill Interfaces
-## [Understand Account Linking](https://developer.amazon.com/en-US/docs/alexa/account-linking/account-linking-concepts.html)
+## Skill Interfaces for Alexa enabled device (like Echo, Show)
+* [AudioPlayer Interface](https://developer.amazon.com/en-US/docs/alexa/custom-skills/audioplayer-interface-reference.html)
+* [Display Interface](https://developer.amazon.com/en-US/docs/alexa/custom-skills/display-interface-reference.html)
+* [VideoApp Interface](https://developer.amazon.com/en-US/docs/alexa/custom-skills/videoapp-interface-reference.html)
+> > How to enable the interface? what intents are available? what are required intents? If there are events supported, what are those?
+## Understand Account Linking 
+* [Concepts](https://developer.amazon.com/en-US/docs/alexa/account-linking/account-linking-concepts.html)
 * [Implement authorization grant type - all skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-authorization-code-grant.html)
 * [Implement implicit grant type - custom skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-implicit-grant.html). Key takeaway, implicit is only available for custom skills.
 ## Pre-built Skills
+* [Different skill models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html} and [pre-built skill list and types](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/list-of-skills.html)
 ## Publish Skill
 ## Skill Metrics
