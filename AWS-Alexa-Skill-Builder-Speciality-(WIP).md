@@ -113,3 +113,5 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Build and publish Alexa skill tutorial](https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-code-samples/build-an-engaging-alexa-skill/module-8)
 > > This is page 8 of tutorial, but you should do this whole tutorial as well.
 ## Skill Metrics
+* [Skill Metrics](https://developer.amazon.com/en-US/docs/alexa/devconsole/measure-skill-usage.html)
+* [Understand metrics](https://developer.amazon.com/en-US/docs/alexa/devconsole/interpret-metrics-results.html)
