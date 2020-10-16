@@ -106,6 +106,6 @@ I did not go through publish process, I just went through it and let it fail to 
 * [Implement authorization grant type - all skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-authorization-code-grant.html)
 * [Implement implicit grant type - custom skills](https://developer.amazon.com/en-US/docs/alexa/account-linking/configure-implicit-grant.html). Key takeaway, implicit is only available for custom skills.
 ## Pre-built Skills
-* [Different skill models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html} and [pre-built skill list and types](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/list-of-skills.html)
+* [Different skill models](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/understanding-the-different-types-of-skills.html) and [pre-built skill list and types](https://developer.amazon.com/en-US/docs/alexa/ask-overviews/list-of-skills.html)
 ## Publish Skill
 ## Skill Metrics
